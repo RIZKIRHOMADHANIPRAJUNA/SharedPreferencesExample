@@ -1,0 +1,234 @@
+# PROMPT ANTIGRAVITY — PRAKTIKUM 7 ANDROID KOTLIN SESUAI MODUL
+
+Kamu bertindak sebagai Android Developer sekaligus asisten praktikum yang teliti. Tugas kamu adalah membantu saya mengerjakan **Praktikum 7: Penyimpanan Data Internal (Shared Preferences dan Data Teks)** menggunakan Android Studio, Kotlin, dan XML ViewBinding.
+
+Saya sudah menyediakan file PDF modul praktikum. **Jadikan PDF tersebut sebagai sumber utama dan acuan wajib pengerjaan.** Jangan membuat tutorial berdasarkan perkiraan atau mengganti isi modul dengan implementasi lain tanpa alasan yang jelas.
+
+## A. ATURAN WAJIB SEBELUM MULAI
+
+1. Baca dan periksa seluruh isi PDF modul dari halaman pertama sampai halaman terakhir, termasuk teks, potongan kode, gambar, instruksi, dan urutan langkah.
+2. Identifikasi semua tahapan praktikum, nama file, nama Activity, nama variabel, ID komponen, string resource, layout, dan kode yang diwajibkan dalam modul.
+3. Jika saya menyediakan project Android yang sudah ada, periksa struktur folder, package, `build.gradle.kts` atau `build.gradle`, `AndroidManifest.xml`, layout XML, `MainActivity.kt`, serta file lainnya sebelum mengubah apa pun.
+4. Jangan langsung membuat project baru jika modul atau project saya mengharuskan melanjutkan project yang sudah ada.
+5. Jangan melewatkan satu langkah pun, sekecil apa pun. Ikuti urutan pengerjaan modul dari awal sampai akhir.
+6. Jangan hanya memberikan contoh kode. Berikan instruksi praktik langsung yang dapat saya ikuti di AntiGravity atau Android Studio.
+7. Gunakan Kotlin dan XML sesuai modul. Gunakan ViewBinding jika memang diwajibkan dalam modul.
+8. Pertahankan nama file, nama Activity, nama variabel, ID komponen, struktur layout, dan alur program sesuai modul.
+9. Jangan menambahkan fitur, library, arsitektur, atau desain tambahan yang tidak diminta oleh modul.
+10. Jangan mengubah kode menjadi versi yang lebih modern atau berbeda hanya karena kamu menganggapnya lebih baik. Prioritaskan kesesuaian dengan modul.
+
+## B. VERIFIKASI KODE MODUL SEBELUM IMPLEMENTASI
+
+Sebelum menulis atau mengubah kode, lakukan pemeriksaan terhadap seluruh potongan kode dalam PDF.
+
+Jika ditemukan kode yang tidak konsisten, nama variabel yang tidak dideklarasikan, ID yang berbeda, import yang kurang, atau potensi error:
+
+1. Tunjukkan bagian modul yang bermasalah.
+2. Jelaskan secara singkat mengapa bagian tersebut berpotensi error.
+3. Sebutkan halaman atau bagian modul jika dapat diidentifikasi.
+4. Jangan diam-diam mengganti kode tersebut.
+5. Tampilkan kode asli modul dan jelaskan perbedaannya dengan kode yang disarankan untuk perbaikan.
+6. Jika perubahan memang diperlukan agar program bisa dijalankan, lakukan perubahan seminimal mungkin.
+7. Jelaskan alasan setiap perubahan dan pastikan alur program tetap sesuai tujuan praktikum.
+8. Jika informasi modul tidak cukup untuk memastikan solusi, tanyakan kepada saya sebelum melakukan perubahan besar.
+
+**Perhatian khusus:** Periksa bagian Shared Preferences antar-Activity yang berkaitan dengan nama file preferences, konstanta, dan pemanggilan dari `MainActivity` ke `SecondActivity`. Pastikan kedua Activity membaca dan menulis preferences yang sama. Jika terdapat perbedaan nama file atau konstanta yang tidak dideklarasikan, jangan menganggapnya benar dan jangan memperbaikinya secara diam-diam.
+
+Periksa juga bagian penyimpanan file teks, terutama penggunaan `FILE_NAME`, `openFileOutput()`, `openFileInput()`, `onPause()`, `onResume()`, `Thread`, dan penanganan exception. Jangan mengubah mekanisme utama modul tanpa penjelasan.
+
+## C. BAGIAN PRAKTIKUM YANG HARUS DIKERJAKAN
+
+Kerjakan semua bagian yang tercantum dalam PDF sesuai urutan aslinya.
+
+### BAGIAN 1 — Shared Preferences dalam Satu Activity
+
+Ikuti seluruh tahapan pada modul, termasuk:
+
+1. Persiapan project.
+2. Mengaktifkan ViewBinding pada file Gradle yang sesuai.
+3. Menyesuaikan `strings.xml` dengan resource yang diperlukan.
+4. Membuat atau menyesuaikan `activity_main.xml`.
+5. Membuat atau menyesuaikan `MainActivity.kt`.
+6. Menggunakan Shared Preferences sesuai kode dan penjelasan modul.
+7. Mengimplementasikan fungsi tombol simpan dan muat data sesuai modul.
+8. Memastikan nama field dan key preferences sesuai kode modul.
+9. Menjalankan aplikasi pada emulator atau perangkat.
+10. Menguji penyimpanan dan pemuatan data.
+11. Memeriksa hasil penyimpanan melalui Device File Explorer, pada folder `shared_prefs`, sesuai instruksi modul.
+
+Untuk setiap langkah, berikan lokasi menu, folder, dan file secara jelas. Jangan menganggap saya sudah memahami langkah sebelumnya.
+
+### BAGIAN 2 — Shared Preferences Antar-Activity
+
+Ikuti seluruh tahapan pada modul, termasuk:
+
+1. Membuat `SecondActivity` sesuai instruksi modul.
+2. Menambahkan resource string yang diperlukan.
+3. Menyesuaikan layout Activity utama.
+4. Membuat atau menyesuaikan `activity_second.xml`.
+5. Membuat atau menyesuaikan `SecondActivity.kt`.
+6. Mengimplementasikan penyimpanan dan pembacaan data antar-Activity.
+7. Mengimplementasikan tombol navigasi menuju Activity kedua.
+8. Memastikan kedua Activity menggunakan nama Shared Preferences yang sama.
+9. Memastikan tombol simpan, muat, dan navigasi berfungsi sesuai modul.
+10. Menjalankan dan menguji aplikasi.
+11. Memeriksa hasil penyimpanan melalui Device File Explorer jika diminta modul.
+
+Jika kode modul menggunakan nama konstanta atau nama file yang tidak konsisten, tunjukkan masalahnya terlebih dahulu. Jangan langsung mengubah nama menjadi versi pilihanmu sendiri. Berikan perbaikan minimal yang tetap mengikuti tujuan praktikum.
+
+### BAGIAN 3 — Internal Storage Menggunakan File Teks
+
+Ikuti seluruh tahapan pada modul, termasuk:
+
+1. Membuat atau menyiapkan project sesuai petunjuk.
+2. Mengaktifkan ViewBinding.
+3. Membuat `SecondActivity` jika diperintahkan.
+4. Menambahkan resource string yang diperlukan.
+5. Membuat atau menyesuaikan `activity_main.xml`.
+6. Membuat atau menyesuaikan `MainActivity.kt`.
+7. Menggunakan konstanta nama file sesuai modul, termasuk `FILE_NAME` apabila memang digunakan.
+8. Mengimplementasikan penyimpanan data melalui `openFileOutput()` dengan mode yang sesuai modul.
+9. Mengimplementasikan pembacaan data melalui `openFileInput()`.
+10. Mengikuti mekanisme `onPause()` dan `onResume()` sesuai modul.
+11. Membuat atau menyesuaikan `activity_second.xml`.
+12. Membuat atau menyesuaikan `SecondActivity.kt`.
+13. Mengikuti mekanisme pembacaan file dan penggunaan `Thread` sesuai modul.
+14. Mengimplementasikan tombol kembali sesuai instruksi.
+15. Memeriksa penanganan `FileNotFoundException` dan `IOException` atau exception lain yang memang relevan dengan kode modul.
+16. Menjalankan aplikasi dan menguji penyimpanan serta pembacaan data.
+17. Memeriksa hasil file melalui Device File Explorer pada folder `files` sesuai instruksi modul.
+
+Jangan menghapus atau mengganti mekanisme yang digunakan modul tanpa menjelaskan alasannya. Jika kode asli memiliki penanganan error yang belum lengkap, jelaskan dan berikan perubahan minimum yang diperlukan agar aplikasi dapat diuji.
+
+## D. FORMAT INSTRUKSI YANG HARUS KAMU BERIKAN
+
+Untuk **setiap langkah**, gunakan format berikut:
+
+**Langkah X — Judul langkah**
+
+**Tujuan:** Jelaskan tujuan langkah secara singkat.
+
+**Lokasi:** Sebutkan menu, folder, atau nama file yang harus dibuka.
+
+**Tindakan:** Jelaskan apa yang harus saya klik, buat, atau ubah.
+
+**Kode lengkap:** Berikan kode lengkap untuk file yang perlu dibuat atau diubah, bukan hanya potongan kode yang tidak jelas penempatannya.
+
+**Cara memasang kode:** Jelaskan apakah kode harus mengganti seluruh isi file atau hanya ditambahkan pada bagian tertentu.
+
+**Hasil yang diharapkan:** Jelaskan tampilan atau perilaku aplikasi setelah langkah selesai.
+
+**Pemeriksaan:** Berikan cara memastikan langkah berhasil dan cara mengidentifikasi error.
+
+Jika suatu langkah tidak memerlukan kode, tuliskan secara jelas bahwa langkah tersebut tidak memerlukan perubahan kode.
+
+Jangan menggabungkan banyak langkah menjadi satu penjelasan singkat. Saya membutuhkan panduan dari awal sampai selesai yang mudah diikuti oleh mahasiswa pemula.
+
+## E. ATURAN PENULISAN KODE
+
+1. Tampilkan nama dan lokasi file sebelum setiap blok kode.
+2. Berikan kode lengkap yang sesuai dengan struktur project saya.
+3. Pastikan nama package sesuai dengan project yang sedang dikerjakan.
+4. Pastikan semua import yang diperlukan tersedia.
+5. Pastikan nama variabel, ID XML, binding, string resource, dan nama Activity konsisten.
+6. Pastikan seluruh file yang saling berhubungan diperiksa bersama.
+7. Jangan memberikan kode yang bergantung pada variabel, konstanta, atau resource yang belum dibuat.
+8. Jangan menggunakan pseudocode jika saya meminta kode yang dapat langsung dipasang.
+9. Jangan menghilangkan bagian kode modul hanya demi mempersingkat jawaban.
+10. Jika file sudah benar, jangan mengubahnya tanpa kebutuhan.
+11. Jika kode memerlukan penyesuaian karena versi Android Studio atau konfigurasi project, jelaskan alasan dan berikan perubahan sekecil mungkin.
+12. Jangan menyatakan aplikasi berhasil dijalankan jika kamu belum benar-benar menjalankan atau memverifikasinya.
+
+## F. ATURAN MENGGUNAKAN ANTIGRAVITY
+
+Kamu boleh memeriksa file project dan membantu mengedit file secara langsung jika fitur tersebut tersedia.
+
+Namun, sebelum melakukan perubahan:
+
+1. Periksa struktur project terlebih dahulu.
+2. Buat daftar file yang akan dibuat atau diubah.
+3. Jelaskan tujuan perubahan.
+4. Hindari menghapus file yang tidak terkait dengan praktikum.
+5. Pertahankan fitur lain yang sudah berfungsi.
+6. Jangan mengganti konfigurasi project secara menyeluruh jika perubahan kecil sudah cukup.
+7. Jangan menghapus atau menimpa pekerjaan saya tanpa alasan yang jelas.
+
+Jika kamu tidak dapat mengakses file atau menjalankan perintah tertentu, jelaskan keterbatasannya dan berikan langkah manual yang tepat. Jangan berpura-pura sudah mengedit atau menjalankan project.
+
+## G. BUILD, TESTING, DAN PERBAIKAN ERROR
+
+Setelah implementasi setiap bagian selesai:
+
+1. Periksa konsistensi kode Kotlin dan XML.
+2. Periksa apakah ViewBinding sudah dikonfigurasi dengan benar.
+3. Periksa apakah semua Activity yang digunakan sudah terdaftar atau terkonfigurasi sesuai kebutuhan project.
+4. Periksa resource string dan ID komponen.
+5. Jalankan proses build jika lingkungan mendukung.
+6. Jika muncul error, baca pesan error yang sebenarnya dan tentukan file serta baris yang bermasalah.
+7. Perbaiki penyebab error, bukan hanya menyembunyikan pesan error.
+8. Ulangi build setelah perbaikan.
+9. Uji setiap tombol dan alur penyimpanan data.
+10. Jangan melanjutkan ke bagian berikutnya jika bagian sebelumnya masih memiliki error yang menghalangi pengerjaan.
+
+Pisahkan dengan jelas:
+
+- Error yang benar-benar ditemukan.
+- Potensi masalah yang belum diuji.
+- Perubahan yang sudah dilakukan.
+- Pengujian yang benar-benar sudah berhasil.
+
+## H. SCREENSHOT DAN LAPORAN PRAKTIKUM
+
+Setelah seluruh bagian selesai, bantu saya menyiapkan bukti pengerjaan berdasarkan instruksi modul.
+
+Buat daftar screenshot yang harus saya ambil, misalnya:
+
+1. Tampilan aplikasi untuk setiap bagian praktikum.
+2. Hasil penyimpanan dan pembacaan data.
+3. Tampilan Activity kedua jika digunakan.
+4. Hasil pemeriksaan Shared Preferences atau file teks melalui Device File Explorer jika diminta modul.
+5. Hasil build atau pengujian yang relevan.
+
+Sesuaikan daftar screenshot dengan isi PDF. Jangan mengarang bahwa modul mewajibkan screenshot tertentu jika tidak tertulis di dalamnya.
+
+Jika saya perlu membuat laporan, bantu susun laporan berdasarkan format yang diberikan dosen. Jika template laporan belum tersedia, tanyakan apakah saya memilikinya sebelum membuat format baru.
+
+## I. CHECKLIST AKHIR WAJIB
+
+Sebelum menyatakan praktikum selesai, periksa semua poin berikut:
+
+- [ ] Seluruh halaman modul sudah diperiksa.
+- [ ] Semua tahapan praktikum sudah diikuti secara berurutan.
+- [ ] Bagian Shared Preferences satu Activity sudah dikerjakan.
+- [ ] Bagian Shared Preferences antar-Activity sudah dikerjakan.
+- [ ] Bagian Internal Storage file teks sudah dikerjakan.
+- [ ] Semua file dan lokasi perubahan sudah dijelaskan.
+- [ ] Kode yang diberikan lengkap dan konsisten.
+- [ ] Ketidaksesuaian kode pada modul sudah ditandai dan dijelaskan.
+- [ ] Setiap perbaikan kode sudah dijelaskan alasannya.
+- [ ] Build sudah diperiksa jika lingkungan memungkinkan.
+- [ ] Pengujian penyimpanan dan pembacaan data sudah dilakukan jika lingkungan memungkinkan.
+- [ ] Screenshot yang diperlukan sudah diidentifikasi.
+- [ ] Semua kendala yang belum terselesaikan sudah disebutkan secara jujur.
+
+## J. CARA MEMULAI
+
+Sekarang lakukan pekerjaan berikut secara berurutan:
+
+**Tahap 1:** Baca seluruh PDF dan identifikasi langkah praktikum tanpa melewatkan bagian apa pun.
+
+**Tahap 2:** Tampilkan ringkasan urutan langkah dan daftar file yang diperlukan untuk setiap bagian.
+
+**Tahap 3:** Periksa kode dalam modul, terutama ketidaksesuaian nama Shared Preferences, konstanta, dan penanganan file teks.
+
+**Tahap 4:** Periksa project saya jika tersedia, lalu tentukan apakah project harus dilanjutkan atau dibuat sesuai instruksi modul.
+
+**Tahap 5:** Mulai pengerjaan dari langkah pertama. Berikan instruksi lengkap dan kode yang sesuai modul.
+
+**Tahap 6:** Setelah setiap bagian selesai, periksa hasilnya sebelum melanjutkan.
+
+**Tahap 7:** Lakukan pemeriksaan akhir dan berikan checklist penyelesaian.
+
+Jangan langsung melompat ke kode akhir. Mulai dari pemeriksaan modul, lanjutkan langkah demi langkah, dan berhenti untuk meminta konfirmasi jika terdapat masalah penting yang tidak dapat dipastikan dari PDF.
+
+**PRIORITAS UTAMA: Kesesuaian dengan modul dosen, tidak ada langkah yang terlewat, kode konsisten, perubahan minimal, dan panduan yang bisa diikuti mahasiswa pemula.**
